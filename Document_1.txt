@@ -1,0 +1,261 @@
+ARQUITECTURAS E INFRAESTRUCTURAS PARA INTELIGENCIA
+ARTIFICIAL
+DOCUMENTATION: CREATE A VM ON MS AZURE
+Introduction
+To carry out these practices we will use the Microsoft Azure infrastructure.
+Microsoft Azure is a cloud computing platform built by Microsoft to build, test, deploy, and
+manage cloud applications and services (https://azure.microsoft.com/es-es/resources/cloudcomputing-dictionary/what-is-azure/)
+As UA students and staff, we have an Azure account for your teaching use.
+xxxx@mscloud.ua.es
+We are logged in to: https://azure.microsoft.com/es-es/
+
+Check your status to access the free credit.
+
+1
+
+Steps:
+The following instructions tell you how to create a virtual machine in Azure, minimizing the cost
+of operation. This does not mean that the chosen options are the only correct ones. When
+creating a virtual machine, the available options should be considered to fit the specific needs.
+1) Create a public IP.
+We search for the "Public IP Addresses" service.
+Click on "Create public IP address"
+Project Details:
+•
+•
+
+Subscription: Azure for Students
+Resource group: Click on create new
+o Group name: grupoest
+The resource group is a logical grouping of different resources that share the
+same permissions
+
+•
+•
+
+Instance details
+o Region: Select "(Europe) West Europe"
+Configuration Details
+o Name: first-ip
+o IP Version: IPv4
+o SKU: Standard (Basic will be retired in the future)
+SKU is the Azure load balancer model. For the moment we leave it in basic
+
+o
+o
+o
+o
+
+Availability Zone: Zone-redundant
+Level: Regional
+IP Address Assignment: Static
+Routing Preference: Internet
+
+Microsoft Network Routing Enables Higher Performance and Availability, but at a
+Higher Cost
+
+•
+•
+•
+
+o Idle Timeout (minutes): Default
+o DNS Name Tag: Default
+Click on Review and create
+Check that everything is correct
+Click on "Create"
+
+2) Creating a virtual machine in the Microsoft cloud.
+We are looking for the "Virtual Machines" service.
+Click on "Create" "Azure Virtual Machine".
+Project Details:
+•
+•
+•
+
+Subscription: Azure for Students
+Resource group: grupoest
+Instance details:
+o Virtual Machine Name: First-Machine
+o Region: (Europe) West Europe
+
+2
+
+The region corresponds to the location of the data center where the virtual machine
+will be hosted. It is important to note that the closer the center is physically
+to the users, the lower latency they will experience. The region must match that
+of the public IP.
+
+o
+o
+o
+o
+o
+
+Availability options: No infrastructure redundancy required
+Security Type: Standard
+Image: Ubuntu (default)
+VM architecture: x64
+Discounted Azure Spot run: No (Not allowed with the size we're
+going to select)
+
+This allows you to use leftover Azure resources at a discounted price. The virtual
+machine can be stopped automatically in the event of a peak in demand.
+
+o
+
+•
+
+•
+
+Size
+▪ Click on View All Sizes
+▪ Size B1ls (≈€4.10/month) in the Series B category
+▪ Click Select
+o Enable hibernation: no
+Manager account
+o Authentication Type: SSH Public Key
+o Username: azureuser
+o SSH Public Key Source: Generate a New Key Pair or Select an
+Existing One
+o SSH Key Type: RSA SSH Format
+Port of Entry Rules
+o Public ports of entry: Allow selected ports
+o Select Input Ports: 80 and 22
+These are the network ports on the VM that will be accessible from the outside.
+•
+•
+
+•
+•
+•
+
+Port 80: This is the port used by HTTP, the hypertext transfer protocol used
+to access all web pages. Most websites use it to stream all of their content.
+Port 22: This is the port used by the SSH (Secure Shell) protocol, which is
+used for secure connection to a remote server. It is used by system
+administrators for server management, among other applications with similar
+functions.
+
+Click Next: Discs
+Virtual machine disk encryption
+o Encryption on the host: No
+OS Disk
+o Operating System Disk Type: HDD
+o Delete with VM: Yes
+Indicates whether the disk will be automatically deleted when the VM is deleted
+
+•
+
+o Key Management: Platform-managed key
+o Enable Ultra Disks support: No
+o Click Next: Networks
+Network Interface
+o Virtual network: Click on create new
+▪ Name: red_maquinas
+▪ Address Range: Leave Default Option (10.0.0.0/16)
+▪ Subnet Name: Leave Default
+o Subnet: default
+Resources within the same network/subnet are accessible to each other.
+
+o
+o
+
+Public IP: first-ip (We select the one we had already created)
+NIC Network Security Group: Basic
+
+3
+
+The basic level allows you to open only the selected ports, while if none is
+selected all ports are accessible from the internet.
+
+•
+•
+•
+•
+•
+•
+•
+•
+•
+
+•
+
+o Public ports of entry: 80 and 22
+o Delete NICs when VM is deleted: Yes
+o Delete public IP when VM is deleted: No
+o Enable accelerated networking: No
+Load Balancing: We don't change anything (off)
+Click on next: Administration
+We leave the options of this screen by default
+Click Next: Supervision
+Alerts: Leave by default (disabled)
+Diagnosis
+o Boot Diagnostics: Disable
+Click Next: Advanced Options
+We leave the options of this screen by default
+Click Next: Tags
+o We create a label with Name: VM Type, Value: First created
+Tags allow us to search and sort VMs created with custom fields.
+Click Next: Review and Create
+On this screen you can check that all the parameters are correct.
+
+•
+
+Click Create
+o If we have selected to generate a new SSH key pair, a dialog
+will appear to download the private key. It's very important
+to keep it, as it's not stored in Azure, and I'll be able to
+get it again.
+o The creation of the virtual machine will take a few seconds.
+
+3) Access to the VM created
+First, the public IP assigned to the created VM is checked:
+• We access the "Virtual Machines" service
+• Click on "first-machine"
+• Under Essential Information, you can find the public IP address
+Second, we enter the VM using SSH:
+•
+
+In a terminal we execute the command "ssh -i clave_privada.pem usuario@ip"
+o Ex: ssh -i primera-clave.pem azureuser@20.47.96.34
+
+Now let's try creating a web server on the server:
+o
+o
+
+sudo apt update
+Sudo apt install apache2
+
+If we type the IP address into the browser, we should see the default page of apache:
+
+4
+
+If the page doesn't appear, check if you've opened port 80 in the settings, and make sure
+you've entered the IP address correctly.
+4) Delete the VM
+It is very important to dispose of the machine when not in use to avoid incurring unnecessary expenses.
+
+To delete the machine, we access the resource we want to delete:
+•
+•
+•
+
+•
+•
+•
+
+We access the "Virtual Machines" service
+Click on "first-machine"
+Click on "Delete"
+A menu will appear to confirm that we want to delete the machine. In it, it allows us to
+select the resources associated with the virtual machine that we want to delete.
+Select "OS Disk" and "Network Interfaces", and leave "Public IP Addresses" unselected
+Select "I have read and understand..."
+Click on "Delete"
+
+We wait for the appeal to be eliminated. Once deleted, if we go to the "Virtual Machines"
+service, it should not appear. However, it may still appear shortly after it is deleted.
+
+5
+
+

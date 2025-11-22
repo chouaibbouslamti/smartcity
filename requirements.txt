@@ -1,0 +1,9 @@
+matplotlib
+pandas
+opencv-python
+mss
+pynput
+ultralytics
+streamlit==1.30.0
+plotly==5.18.0
+streamlit

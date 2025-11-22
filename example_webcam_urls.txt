@@ -1,0 +1,35 @@
+# Example Public Webcam URLs
+# 
+# NOTE: These are example URL patterns. You need to find actual working URLs
+# from public webcam websites like:
+# - http://www.insecam.org/
+# - https://www.earthcam.com/
+# - https://www.skylinewebcams.com/
+# - https://www.webcamtaxi.com/en/
+#
+# To find working URLs:
+# 1. Visit one of the websites above
+# 2. Browse webcams
+# 3. Use browser developer tools (F12) -> Network tab to find stream URLs
+# 4. Look for URLs ending in .mjpg, .mjpeg, or containing "video" or "stream"
+#
+# Common URL patterns:
+# http://IP:PORT/axis-cgi/mjpg/video.cgi
+# http://IP:PORT/mjpg/video.mjpg
+# http://IP:PORT/video.mjpg
+# rtsp://IP:PORT/stream
+#
+# Replace the examples below with actual working URLs you find:
+
+# Example 1: HTTP MJPEG stream (replace with actual URL)
+# http://example.com/video.mjpg
+
+# Example 2: RTSP stream (replace with actual URL)
+# rtsp://example.com:554/stream
+
+# Example 3: Axis camera (replace IP and port)
+# http://192.168.1.100:8080/axis-cgi/mjpg/video.cgi
+
+# To test URLs, use:
+# python3 find_webcam_url.py "http://your-url-here"
+

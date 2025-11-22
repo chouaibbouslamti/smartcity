@@ -1,0 +1,208 @@
+nohup: ignoring input
+Server started, waiting for 1 clients to connect...
+Client ('127.0.0.1', 34118) connected.
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 2 persons, 1 tv, 642.1ms
+Speed: 62.9ms preprocess, 642.1ms inference, 9.0ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 2 @ 2025-11-21 19:55:56
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 2 persons, 1 car, 1 tv, 486.6ms
+Speed: 13.2ms preprocess, 486.6ms inference, 6.7ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 2 @ 2025-11-21 19:55:58
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 2 persons, 1 tv, 462.9ms
+Speed: 14.9ms preprocess, 462.9ms inference, 5.1ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 2 @ 2025-11-21 19:56:03
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 3 persons, 1 car, 1 tv, 1104.7ms
+Speed: 14.3ms preprocess, 1104.7ms inference, 25.2ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 2 @ 2025-11-21 19:56:09
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 3 persons, 1 tv, 618.3ms
+Speed: 28.5ms preprocess, 618.3ms inference, 6.1ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 3 @ 2025-11-21 19:56:13
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 2 persons, 1 tv, 1493.6ms
+Speed: 22.2ms preprocess, 1493.6ms inference, 4.8ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 2 @ 2025-11-21 19:56:20
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 2 persons, 1 car, 1 tv, 1170.7ms
+Speed: 58.5ms preprocess, 1170.7ms inference, 17.5ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 2 @ 2025-11-21 19:56:26
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 3 persons, 846.3ms
+Speed: 12.4ms preprocess, 846.3ms inference, 4.2ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 1 @ 2025-11-21 19:56:29
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 1 person, 463.7ms
+Speed: 9.6ms preprocess, 463.7ms inference, 9.7ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 1 @ 2025-11-21 19:56:33
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 3 persons, 1 car, 1 tv, 664.6ms
+Speed: 20.3ms preprocess, 664.6ms inference, 6.8ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 1 @ 2025-11-21 19:56:40
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 4 persons, 474.3ms
+Speed: 12.8ms preprocess, 474.3ms inference, 5.1ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 1 @ 2025-11-21 19:56:43
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 1 person, 646.3ms
+Speed: 19.1ms preprocess, 646.3ms inference, 5.3ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 1 @ 2025-11-21 19:56:48
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 1 person, 1 car, 463.7ms
+Speed: 16.4ms preprocess, 463.7ms inference, 4.5ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 1 @ 2025-11-21 19:56:53
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 2 persons, 498.2ms
+Speed: 24.9ms preprocess, 498.2ms inference, 7.9ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 1 @ 2025-11-21 19:56:58
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 2 persons, 1 car, 1 tv, 1433.2ms
+Speed: 35.6ms preprocess, 1433.2ms inference, 11.6ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 1 @ 2025-11-21 19:57:05
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 3 persons, 1 car, 1 tv, 1438.2ms
+Speed: 41.8ms preprocess, 1438.2ms inference, 8.7ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 1 @ 2025-11-21 19:57:10
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 1 person, 1 tv, 519.5ms
+Speed: 15.7ms preprocess, 519.5ms inference, 4.6ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 1 @ 2025-11-21 19:57:13
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 1 person, 425.3ms
+Speed: 14.5ms preprocess, 425.3ms inference, 4.0ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 1 @ 2025-11-21 19:57:19
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 1 person, 1 tv, 520.5ms
+Speed: 8.0ms preprocess, 520.5ms inference, 4.8ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 1 @ 2025-11-21 19:57:24
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 1 person, 480.8ms
+Speed: 13.8ms preprocess, 480.8ms inference, 2.8ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 0 @ 2025-11-21 19:57:29
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 (no detections), 616.8ms
+Speed: 8.1ms preprocess, 616.8ms inference, 3.0ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 0 @ 2025-11-21 19:57:34
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 (no detections), 727.9ms
+Speed: 15.3ms preprocess, 727.9ms inference, 9.0ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 0 @ 2025-11-21 19:57:39
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 1 person, 1 car, 1486.4ms
+Speed: 9.4ms preprocess, 1486.4ms inference, 14.2ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 0 @ 2025-11-21 19:57:45
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 (no detections), 503.9ms
+Speed: 12.4ms preprocess, 503.9ms inference, 3.4ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 0 @ 2025-11-21 19:57:49
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 1 person, 633.6ms
+Speed: 13.8ms preprocess, 633.6ms inference, 4.5ms postprocess per image at shape (1, 3, 416, 640)
+People Counter: 1 @ 2025-11-21 19:57:54
+
+--------------------------------------------------------------------------------
+[INFO] Client ('127.0.0.1', 34118) Data Received!
+[INFO] Evaluating the data...
+
+0: 416x640 2 persons, 799.6ms
+Speed: 19.8ms preprocess, 799.6ms inference, 4.3ms postprocess per image at shape (1, 3, 416, 640)
